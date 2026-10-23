@@ -1,0 +1,17 @@
+---
+source_file: "tests/events_test.rs"
+type: "code"
+community: "events_test.rs"
+location: "L71"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/events_testrs
+---
+
+# test_server_message_deserialization_error()
+
+## Connections
+- [[events_test.rs]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/events_testrs
